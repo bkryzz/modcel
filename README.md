@@ -38,6 +38,8 @@ versions ≤2.0, it also includes older modules for 3D simulation of e.g. sphero
   - <b>Multistate:</b> each cell/agent evolves by probabilistic Markov chain through discrete states,
   e.g., from “healthy” to "diseased" (with progressive states) to “dead”.
 
+<img width="2570" height="1983" alt="dynamics" src="https://github.com/user-attachments/assets/1a7d61df-d129-42fe-ae6e-18101d5ae384" />
+
 MODCEL is written with a mix of Python for the user-interaction parts
 (creating and managing input files and cell configs, creating and
 managing 2D maps and xy-plots of interesting quantities, etc...), and
