@@ -40,8 +40,8 @@ versions ≤2.0, it also includes older modules for 3D simulation of e.g. sphero
 
 <figure>
 <img width="640" height="496" alt="dynamics" src="https://github.com/user-attachments/assets/1a7d61df-d129-42fe-ae6e-18101d5ae384" />
-<figcaption>
-    <strong>Evolution in time of the structure of a liver sinusoid. Blue regions indicate blood flow, sandwiched between layers of hepatocytes. Pink centers are Kupffer cells. Purple centers are Hepatic stellate cells.
+<figcaption style="color: #555;">
+    Evolution in time of the structure of a liver sinusoid. Blue regions indicate blood flow, sandwiched between layers of hepatocytes. Pink centers are Kupffer cells. Purple centers are Hepatic stellate cells.
   </figcaption>
 </figure>
 
