@@ -39,7 +39,7 @@ versions ≤2.0, it also includes older modules for 3D simulation of e.g. sphero
   e.g., from “healthy” to "diseased" (with progressive states) to “dead”.
 
 <p align="center">
-  <img width="640" height="496" alt="dynamics" src="https://github.com/user-attachments/assets/1a7d61df-d129-42fe-ae6e-18101d5ae384" />
+  <img width="640" alt="dynamics" src="https://github.com/user-attachments/assets/1a7d61df-d129-42fe-ae6e-18101d5ae384" />
 <br>
     <em> Evolution in time of the structure of a liver sinusoid. Blue regions indicate blood flow, sandwiched between layers of hepatocytes. Pink centers are Kupffer cells. Purple centers are Hepatic stellate cells. </em>
 </p>
@@ -63,6 +63,12 @@ at OpenMP parallelization.
   <img width="640" alt="imageproc" src="https://github.com/user-attachments/assets/305acf37-7375-4d90-9134-88d05e7b6a80" />
 <br>
     <em> The main window of the</em> imageproc <em> image analysis module to generate input structures for the ModLog simulation of tissue evolution. </em>
+</p>
+
+<p align="center">
+  <img width="640" alt="rateeq" src="https://github.com/user-attachments/assets/0e79e61f-b1b7-4354-a47e-3ff55565394f" />
+<br>
+    <em> The main window of the</em> interpreter <em> module to generate the biochemical equations for each cell type in the simulation. </em>
 </p>
 
 
