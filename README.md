@@ -59,7 +59,11 @@ at OpenMP parallelization.
 
 ----- Starting with version >2.5 the model has turned yet more general: arbitrary number of cell types, metabolites, border agents, Boolean logic, and more.
 
-<img width="640" alt="imageproc" src="https://github.com/user-attachments/assets/305acf37-7375-4d90-9134-88d05e7b6a80" />
+<p align="center">
+  <img width="640" alt="imageproc" src="https://github.com/user-attachments/assets/305acf37-7375-4d90-9134-88d05e7b6a80" />
+<br>
+    <em> The main window of the</em>em> imageproc <em> image analysis module to generate input structures for the ModLog simulation of tissue evolution. </em>
+</p>
 
 
 ---------------------------------------------------------------------------
